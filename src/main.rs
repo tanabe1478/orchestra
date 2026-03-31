@@ -2,6 +2,7 @@ mod cli;
 mod pipeline;
 mod queue;
 mod tmux;
+mod watcher;
 
 use clap::Parser;
 
