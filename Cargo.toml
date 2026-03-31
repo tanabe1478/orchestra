@@ -1,0 +1,22 @@
+[package]
+name = "orchestra"
+version = "0.1.0"
+edition = "2021"
+description = "Multi-agent orchestration system for Claude Code"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+notify = "6"             # File watcher (cross-platform fswatch/inotify)
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"
+assert_cmd = "2"
+predicates = "3"

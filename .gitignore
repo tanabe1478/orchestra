@@ -1,0 +1,7 @@
+/target
+queue/
+logs/
+.harnecess/
+dashboard.md
+.DS_Store
+.reference/
